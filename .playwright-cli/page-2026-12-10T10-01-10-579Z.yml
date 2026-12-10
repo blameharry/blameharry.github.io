@@ -1,0 +1,17 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - img "harry, holding a name plate in a mugshot" [ref=e4]
+    - heading "blameharry" [level=1] [ref=e5]
+    - paragraph [ref=e6]: Cool stuff on the internet, made for fun. If it breaks, blame harry.
+  - heading "Projects" [level=2] [ref=e7]
+  - link [ref=e8] [cursor=pointer]:
+    - /url: /resume-builder/
+    - generic [aria-hidden] [ref=e9]: 📄
+    - generic [ref=e10]:
+      - text: Resume Builder
+      - paragraph [ref=e11]: Build a proper resume in your browser. Three templates, AI writing with your own key, no login, nothing leaves your machine.
+    - generic [aria-hidden] [ref=e12]: →
+  - generic [ref=e13]:
+    - text: Made for fun.
+    - link "github.com/blameharry" [ref=e14] [cursor=pointer]:
+      - /url: https://github.com/blameharry

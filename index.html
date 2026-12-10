@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>blameharry</title>
+<meta name="description" content="Cool stuff on the internet, made for fun. Blame harry." />
+<meta name="theme-color" content="#1c1b17" />
+<meta property="og:title" content="blameharry" />
+<meta property="og:description" content="Cool stuff on the internet, made for fun. Blame harry." />
+<meta property="og:image" content="https://blameharry.github.io/og.png" />
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<style>
+  :root { --orange: #e4532b; --ink: #1c1b17; --cream: #faf8f2; --rule: #dad5c8; --muted: #6b665c; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 16px/1.5 Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  .hero { text-align: center; }
+  .hero img { width: 240px; height: 240px; border-radius: 24px; }
+  h1 { font-size: 44px; letter-spacing: -0.03em; margin: 12px 0 4px; }
+  h1 span { color: var(--orange); }
+  .tag { color: var(--muted); margin: 0; font-size: 18px; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 56px 0 12px; }
+  .card {
+    display: flex; gap: 18px; align-items: center;
+    background: #fff; border: 2px solid var(--ink); border-radius: 16px;
+    padding: 18px 20px; text-decoration: none; color: inherit;
+    box-shadow: 4px 4px 0 var(--ink); transition: transform 0.1s, box-shadow 0.1s;
+  }
+  .card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--orange); }
+  .card .icon {
+    flex: none; width: 56px; height: 56px; border-radius: 12px; background: var(--orange);
+    display: grid; place-items: center; font-size: 28px;
+  }
+  .card b { font-size: 18px; }
+  .card p { margin: 2px 0 0; color: var(--muted); font-size: 15px; }
+  .card .go { margin-left: auto; font-size: 22px; color: var(--orange); }
+  footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 64px; }
+  footer a { color: var(--orange); }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="mugshot.png" alt="harry, holding a name plate in a mugshot" />
+    <h1>blame<span>harry</span></h1>
+    <p class="tag">Cool stuff on the internet, made for fun. If it breaks, blame harry.</p>
+  </section>
+
+  <h2>Projects</h2>
+  <a class="card" href="/resume-builder/">
+    <span class="icon" aria-hidden="true">📄</span>
+    <span>
+      <b>Resume Builder</b>
+      <p>Build a proper resume in your browser. Three templates, AI writing with your own key, no login, nothing leaves your machine.</p>
+    </span>
+    <span class="go" aria-hidden="true">→</span>
+  </a>
+
+  <footer>Made for fun. <a href="https://github.com/blameharry">github.com/blameharry</a></footer>
+</main>
+</body>
+</html>
